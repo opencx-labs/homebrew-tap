@@ -1,28 +1,28 @@
 class Difu < Formula
   desc "Codex agents and guided pull request reviews in the terminal"
   homepage "https://github.com/opencx-labs/homebrew-tap"
-  version "0.52.0"
+  version "0.53.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/opencx-labs/homebrew-tap/releases/download/difu-v0.52.0/difu-0.52.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d9ba8f4943639dd3f379079a1b0cd445f9198fc35795e509e142d3afa24da9c3"
+      url "https://github.com/opencx-labs/homebrew-tap/releases/download/difu-v0.53.0/difu-0.53.0-aarch64-apple-darwin.tar.gz"
+      sha256 "297722b6ae92de235b11c02d47d8283b3b81c96e2ef1b6dc2df2407da7a9fa65"
     end
     on_intel do
-      url "https://github.com/opencx-labs/homebrew-tap/releases/download/difu-v0.52.0/difu-0.52.0-x86_64-apple-darwin.tar.gz"
-      sha256 "569649487cb1241c17eb651d06372ee2b7d3917fd191956a386cbe0aca7a60ca"
+      url "https://github.com/opencx-labs/homebrew-tap/releases/download/difu-v0.53.0/difu-0.53.0-x86_64-apple-darwin.tar.gz"
+      sha256 "6b28cf45b35c2bf48bcdb28538fa04df593563c21825403eab7d3b5baee4eff8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/opencx-labs/homebrew-tap/releases/download/difu-v0.52.0/difu-0.52.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "f900cb1ea65257d79bdb2f3e383dc832843b73ae3b3477d62afadcddd6189b93"
+      url "https://github.com/opencx-labs/homebrew-tap/releases/download/difu-v0.53.0/difu-0.53.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1f0ed3577f9b7ae3f34061d97d451e1d686a72b10b71182a0aaca04dbd639330"
     end
     on_intel do
-      url "https://github.com/opencx-labs/homebrew-tap/releases/download/difu-v0.52.0/difu-0.52.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "af1ecaf4721b44eacc8561c50145f8612a655c0580b23630de20b0fa8465d9c1"
+      url "https://github.com/opencx-labs/homebrew-tap/releases/download/difu-v0.53.0/difu-0.53.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ed91dbe601b3f44066c852c720c97c82edb59cf089c99026d53ea37a1e659f6e"
     end
   end
 
