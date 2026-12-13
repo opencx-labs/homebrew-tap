@@ -1,6 +1,6 @@
 cask "work@alpha" do
-  version "0.1.0-alpha.51"
-  sha256 "cdd1d43c051f7f98d98d389dd8508bbda927c6fe5a816021189a68df941d2d44"
+  version "0.1.0-alpha.52"
+  sha256 "a71ddd32ed2feb9f1b603d9ab0a0bb67610195fdacff84a22273518087c06be9"
 
   url "https://github.com/opencx-labs/catamorphic/releases/download/desktop-v#{version}/Work-#{version}-arm64.dmg"
   name "Work"
