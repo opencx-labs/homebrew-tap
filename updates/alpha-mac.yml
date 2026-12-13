@@ -1,11 +1,11 @@
-version: 0.1.0-alpha.52
+version: 0.1.0-alpha.53
 files:
-  - url: https://github.com/opencx-labs/catamorphic/releases/download/desktop-v0.1.0-alpha.52/Work-0.1.0-alpha.52-arm64.zip
-    sha512: 7/sBzqxVhdE84cSl5DNK0cBg9ZN3FrnQHHQ2OZXGuw9F7FA9Ywo1J3j8L/Y/Cpt9GwWYM3zlA6jXu/TlR7UzKw==
-    size: 262587989
-  - url: https://github.com/opencx-labs/catamorphic/releases/download/desktop-v0.1.0-alpha.52/Work-0.1.0-alpha.52-arm64.dmg
-    sha512: iekddTbi6vq4TM58XACPKJIg1LQmUdbeSP5eSazM6O7BhFxZD9lUvC9zl5OLx2k2Z9kWuw8vYPkbNeH1OjolqA==
-    size: 271778007
-path: https://github.com/opencx-labs/catamorphic/releases/download/desktop-v0.1.0-alpha.52/Work-0.1.0-alpha.52-arm64.zip
-sha512: 7/sBzqxVhdE84cSl5DNK0cBg9ZN3FrnQHHQ2OZXGuw9F7FA9Ywo1J3j8L/Y/Cpt9GwWYM3zlA6jXu/TlR7UzKw==
-releaseDate: '2026-12-13T10:52:30.844Z'
+  - url: https://github.com/opencx-labs/catamorphic/releases/download/desktop-v0.1.0-alpha.53/Work-0.1.0-alpha.53-arm64.zip
+    sha512: sIzoW/lClskyo77l9UP7j/Qf0b/ropz9FPhXjVw4j0YyXujCPeAVwOR6R4GdRvnZjAZpv5vRB3F4qMChhCHb0Q==
+    size: 262589621
+  - url: https://github.com/opencx-labs/catamorphic/releases/download/desktop-v0.1.0-alpha.53/Work-0.1.0-alpha.53-arm64.dmg
+    sha512: tH8qHZmpV7/LLkq6v0pGf3Gh3mq3rQVeHr0tOp1Iy68xR3tUD4m1NV19z/Tqpjcz/C3zrgVSt5VFUqTbL4m2yg==
+    size: 271776388
+path: https://github.com/opencx-labs/catamorphic/releases/download/desktop-v0.1.0-alpha.53/Work-0.1.0-alpha.53-arm64.zip
+sha512: sIzoW/lClskyo77l9UP7j/Qf0b/ropz9FPhXjVw4j0YyXujCPeAVwOR6R4GdRvnZjAZpv5vRB3F4qMChhCHb0Q==
+releaseDate: '2026-12-13T17:11:16.274Z'
