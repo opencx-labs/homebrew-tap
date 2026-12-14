@@ -1,6 +1,16 @@
 # homebrew-tap
 
-Homebrew packages for Catamorphic and difu.
+Homebrew packages for Work and difu.
+
+## Work Preview
+
+Install Work on an Apple silicon Mac running macOS 13 or later.
+
+```sh
+brew install --cask opencx-labs/tap/work@alpha
+```
+
+Use `work@alpha` in place of the retired `catamorphic@alpha` cask.
 
 ## difu
 
