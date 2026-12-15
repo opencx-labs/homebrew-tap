@@ -1,11 +1,11 @@
-version: 0.1.0-alpha.56
+version: 0.1.0-alpha.57
 files:
-  - url: https://github.com/opencx-labs/catamorphic/releases/download/desktop-v0.1.0-alpha.56/Work-0.1.0-alpha.56-arm64.zip
-    sha512: BmjMsiuR2wgbn4PYLYWud9sBVZDV9ov9JfZ0KNuDW6Qm0dXa4MlwEhs/7RZCACBuIcnpmxUNBHKc9DXpV5wWhQ==
-    size: 262620771
-  - url: https://github.com/opencx-labs/catamorphic/releases/download/desktop-v0.1.0-alpha.56/Work-0.1.0-alpha.56-arm64.dmg
-    sha512: mW6oyy1U2eDE32h7QJs1WpV32p6H9qjADK1CSrTIfsMnwkGFDGL0phfMEibokIv2CTne121nB1y8bysh+z6rnQ==
-    size: 271794864
-path: https://github.com/opencx-labs/catamorphic/releases/download/desktop-v0.1.0-alpha.56/Work-0.1.0-alpha.56-arm64.zip
-sha512: BmjMsiuR2wgbn4PYLYWud9sBVZDV9ov9JfZ0KNuDW6Qm0dXa4MlwEhs/7RZCACBuIcnpmxUNBHKc9DXpV5wWhQ==
-releaseDate: '2026-12-14T16:38:37.885Z'
+  - url: https://downloads.opencx.work/desktop/0.1.0-alpha.57/Work-0.1.0-alpha.57-arm64.zip
+    sha512: 8ZHc7IANNB2S0+V70r8jrOG//Ajv2ijRBTWaktrKAAAa8MN7v+EQu7MUSFP/vHp0tsuPAvtq3KyPg+urmJsRFg==
+    size: 262618538
+  - url: https://downloads.opencx.work/desktop/0.1.0-alpha.57/Work-0.1.0-alpha.57-arm64.dmg
+    sha512: sVfpwqdFhAAbqk/zD5NvbGq643Xm0GAAx+6kzjPEorcHmIlB54GpV+8ZVKrPNaSyoRle21HZs2VWNam+gB2ulw==
+    size: 271798957
+path: https://downloads.opencx.work/desktop/0.1.0-alpha.57/Work-0.1.0-alpha.57-arm64.zip
+sha512: 8ZHc7IANNB2S0+V70r8jrOG//Ajv2ijRBTWaktrKAAAa8MN7v+EQu7MUSFP/vHp0tsuPAvtq3KyPg+urmJsRFg==
+releaseDate: '2026-12-15T00:13:53.286Z'

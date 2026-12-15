@@ -1,8 +1,8 @@
 cask "work@alpha" do
-  version "0.1.0-alpha.56"
-  sha256 "40ffbb3699da8e78f4ee0426dd69843fe41fe1e935fcb7cc631e8742b45e028d"
+  version "0.1.0-alpha.57"
+  sha256 "bf9ae791c2b1e11d85723ce86c0f86cae3376de1482be46a2d907aec4f8bc607"
 
-  url "https://github.com/opencx-labs/catamorphic/releases/download/desktop-v#{version}/Work-#{version}-arm64.dmg"
+  url "https://downloads.opencx.work/desktop/#{version}/Work-#{version}-arm64.dmg"
   name "Work"
   desc "Local-first workspace for projects, agents, workflows, and apps"
   homepage "https://work.software/"
