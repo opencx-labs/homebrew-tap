@@ -10,6 +10,10 @@ Install Work on an Apple silicon Mac running macOS 13 or later.
 brew install --cask opencx-labs/tap/work@alpha
 ```
 
+If Homebrew asks for trust, review [the Work cask](Casks/work@alpha.rb).
+To trust only this cask, run `brew trust --cask opencx-labs/tap/work@alpha`
+and retry the install.
+
 Use `work@alpha` in place of the retired `catamorphic@alpha` cask.
 
 ## difu
