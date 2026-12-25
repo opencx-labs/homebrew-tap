@@ -1,11 +1,11 @@
-version: 0.1.0-alpha.64
+version: 0.1.0-alpha.65
 files:
-  - url: https://downloads.opencx.work/desktop/0.1.0-alpha.64/Work-0.1.0-alpha.64-arm64.zip
-    sha512: /49RqI3HWQEacvUl9pdBu+SJ+/EZCaXS/n2EA4Lhf9QQO/ODrUBSVcJ2BSMhcPW2JNQuGBvFe0DfUMba3aj12g==
-    size: 262925938
-  - url: https://downloads.opencx.work/desktop/0.1.0-alpha.64/Work-0.1.0-alpha.64-arm64.dmg
-    sha512: s7jsHRlZ26z+fxwuL6VzTmRbaVOiIX80J1lNYXmXUWW0pw+H8RynzkBmGxP0sggyXHvkUn+haUOvmOEor0mQ1Q==
-    size: 272118985
-path: https://downloads.opencx.work/desktop/0.1.0-alpha.64/Work-0.1.0-alpha.64-arm64.zip
-sha512: /49RqI3HWQEacvUl9pdBu+SJ+/EZCaXS/n2EA4Lhf9QQO/ODrUBSVcJ2BSMhcPW2JNQuGBvFe0DfUMba3aj12g==
-releaseDate: '2026-12-24T21:26:09.804Z'
+  - url: https://downloads.opencx.work/desktop/0.1.0-alpha.65/Work-0.1.0-alpha.65-arm64.zip
+    sha512: oAkB+mkxYefnQ3QA1i0XLwLz9lLiS14upzfAGyJei5SpzfQx0L1qgjfU/8cIO4oDmSMmx4CRD+cWz3KkYDMGyg==
+    size: 262926703
+  - url: https://downloads.opencx.work/desktop/0.1.0-alpha.65/Work-0.1.0-alpha.65-arm64.dmg
+    sha512: pfmIzjGEmNi6Ztcvo98ZA9n/yDhMz+WkiQmsp9f80+nL+dzYg9cTArGFDFndhJn/eWMOEqMdkfDLDDCTg8neaA==
+    size: 272120429
+path: https://downloads.opencx.work/desktop/0.1.0-alpha.65/Work-0.1.0-alpha.65-arm64.zip
+sha512: oAkB+mkxYefnQ3QA1i0XLwLz9lLiS14upzfAGyJei5SpzfQx0L1qgjfU/8cIO4oDmSMmx4CRD+cWz3KkYDMGyg==
+releaseDate: '2026-12-25T16:19:28.094Z'
