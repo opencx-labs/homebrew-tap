@@ -1,6 +1,6 @@
 cask "work@alpha" do
-  version "0.1.0-alpha.65"
-  sha256 "32d8d32f0defa3eb94063265087321f2ea15136f2d6326117ca6133b6bbd8e99"
+  version "0.1.0-alpha.66"
+  sha256 "fd1d59769c46902109ef08f458c11d43b79c1fdab41ee86d5a6eefa869c60c49"
 
   url "https://downloads.opencx.work/desktop/#{version}/Work-#{version}-arm64.dmg"
   name "Work"
